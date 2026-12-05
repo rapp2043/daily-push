@@ -1,6 +1,5 @@
 {
   "used_urls": [
-    "https://www.morningstar.com/news/business-wire/20260218663261/new-research-from-apexanalytix-highlights-the-quantum-paradox-urging-leaders-to-future-proof-supplier-platforms",
     "https://www.eurekalert.org/news-releases/1109442",
     "https://knowridge.com/2026/03/hidden-side-effects-and-surprising-brain-benefits-of-cholesterol-drugs/",
     "https://www.msn.com/en-us/personal-development/emotional-intelligence-and-self-awareness/new-psychology-study-reveals-we-consistently-underestimate-our-power-in-close-relationships/ar-AA1YKh3C",
@@ -99,15 +98,10 @@
     "https://news.sonoma.edu/articles/2026/sonoma-state-research-challenges-assumptions-about-wine-tourists",
     "https://phys.org/news/2024-06-success-failure.html",
     "https://note.com/koudou_coach/n/ndcd8cba02101?hl=en",
-    "https://www.msn.com/en-us/news/other/can-psychedelics-improve-decision-making/ar-AA2hS6u1"
+    "https://www.msn.com/en-us/news/other/can-psychedelics-improve-decision-making/ar-AA2hS6u1",
+    "https://www.msn.com/en-us/entertainment/general/new-poll-challenges-assumptions-about-teenage-boys-and-the-manosphere/ar-AA2iSLFl"
   ],
   "headlines": [
-    {
-      "url": "https://www.morningstar.com/news/business-wire/20260218663261/new-research-from-apexanalytix-highlights-the-quantum-paradox-urging-leaders-to-future-proof-supplier-platforms",
-      "title": "New Research From apexanalytix Highlights the Quantum Paradox, Urging Leaders to Future-Proof Supplier Platforms",
-      "topic": "emerging technology risk",
-      "date": "2026-03-17"
-    },
     {
       "url": "https://www.eurekalert.org/news-releases/1109442",
       "title": "UC Irvine professor wins criminology's equivalent of the Nobel Prize",
@@ -701,6 +695,12 @@
       "title": "Can psychedelics improve decision-making?",
       "topic": "psychedelics research",
       "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.msn.com/en-us/entertainment/general/new-poll-challenges-assumptions-about-teenage-boys-and-the-manosphere/ar-AA2iSLFl",
+      "title": "New poll challenges assumptions about teenage boys and the manosphere",
+      "topic": "teen internet culture",
+      "date": "2026-12-05"
     }
   ]
 }
