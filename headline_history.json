@@ -1,6 +1,5 @@
 {
   "used_urls": [
-    "https://www.eurekalert.org/news-releases/1109442",
     "https://knowridge.com/2026/03/hidden-side-effects-and-surprising-brain-benefits-of-cholesterol-drugs/",
     "https://www.msn.com/en-us/personal-development/emotional-intelligence-and-self-awareness/new-psychology-study-reveals-we-consistently-underestimate-our-power-in-close-relationships/ar-AA1YKh3C",
     "https://www.investopedia.com/how-many-americans-save-usd500-000-by-40-the-answer-reveals-a-surprising-reality-11926513",
@@ -99,15 +98,10 @@
     "https://phys.org/news/2024-06-success-failure.html",
     "https://note.com/koudou_coach/n/ndcd8cba02101?hl=en",
     "https://www.msn.com/en-us/news/other/can-psychedelics-improve-decision-making/ar-AA2hS6u1",
-    "https://www.msn.com/en-us/entertainment/general/new-poll-challenges-assumptions-about-teenage-boys-and-the-manosphere/ar-AA2iSLFl"
+    "https://www.msn.com/en-us/entertainment/general/new-poll-challenges-assumptions-about-teenage-boys-and-the-manosphere/ar-AA2iSLFl",
+    "https://www.newswise.com/articles/unintended-consequences-of-service-robots-recent-progress-and-future-research-directions"
   ],
   "headlines": [
-    {
-      "url": "https://www.eurekalert.org/news-releases/1109442",
-      "title": "UC Irvine professor wins criminology's equivalent of the Nobel Prize",
-      "topic": "criminology",
-      "date": "2026-03-18"
-    },
     {
       "url": "https://knowridge.com/2026/03/hidden-side-effects-and-surprising-brain-benefits-of-cholesterol-drugs/",
       "title": "Hidden side effects and surprising brain benefits of cholesterol drugs",
@@ -701,6 +695,12 @@
       "title": "New poll challenges assumptions about teenage boys and the manosphere",
       "topic": "teen internet culture",
       "date": "2026-12-05"
+    },
+    {
+      "url": "https://www.newswise.com/articles/unintended-consequences-of-service-robots-recent-progress-and-future-research-directions",
+      "title": "Unintended Consequences of Service Robots - Recent Progress and Future Research Directions",
+      "topic": "service robotics",
+      "date": "2026-12-16"
     }
   ]
 }
