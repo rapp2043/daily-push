@@ -1,6 +1,5 @@
 {
   "used_urls": [
-    "https://knowridge.com/2026/03/hidden-side-effects-and-surprising-brain-benefits-of-cholesterol-drugs/",
     "https://www.msn.com/en-us/personal-development/emotional-intelligence-and-self-awareness/new-psychology-study-reveals-we-consistently-underestimate-our-power-in-close-relationships/ar-AA1YKh3C",
     "https://www.investopedia.com/how-many-americans-save-usd500-000-by-40-the-answer-reveals-a-surprising-reality-11926513",
     "https://www.msn.com/en-us/sports/nba/my-research-on-wheelchair-basketball-challenges-one-of-the-biggest-assumptions-about-sex-differences-in-sports/ar-AA1YP74v",
@@ -99,15 +98,10 @@
     "https://note.com/koudou_coach/n/ndcd8cba02101?hl=en",
     "https://www.msn.com/en-us/news/other/can-psychedelics-improve-decision-making/ar-AA2hS6u1",
     "https://www.msn.com/en-us/entertainment/general/new-poll-challenges-assumptions-about-teenage-boys-and-the-manosphere/ar-AA2iSLFl",
-    "https://www.newswise.com/articles/unintended-consequences-of-service-robots-recent-progress-and-future-research-directions"
+    "https://www.newswise.com/articles/unintended-consequences-of-service-robots-recent-progress-and-future-research-directions",
+    "https://scitechdaily.com/massive-study-of-50000-women-challenges-assumptions-about-exercise-and-heart-health/"
   ],
   "headlines": [
-    {
-      "url": "https://knowridge.com/2026/03/hidden-side-effects-and-surprising-brain-benefits-of-cholesterol-drugs/",
-      "title": "Hidden side effects and surprising brain benefits of cholesterol drugs",
-      "topic": "medical research",
-      "date": "2026-03-19"
-    },
     {
       "url": "https://www.msn.com/en-us/personal-development/emotional-intelligence-and-self-awareness/new-psychology-study-reveals-we-consistently-underestimate-our-power-in-close-relationships/ar-AA1YKh3C",
       "title": "New psychology study reveals we consistently underestimate our power in close relationships",
@@ -701,6 +695,12 @@
       "title": "Unintended Consequences of Service Robots - Recent Progress and Future Research Directions",
       "topic": "service robotics",
       "date": "2026-12-16"
+    },
+    {
+      "url": "https://scitechdaily.com/massive-study-of-50000-women-challenges-assumptions-about-exercise-and-heart-health/",
+      "title": "Massive Study of 50,000 Women Challenges Assumptions About Exercise and Heart Health",
+      "topic": "women's health",
+      "date": "2026-12-26"
     }
   ]
 }
